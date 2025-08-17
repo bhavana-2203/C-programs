@@ -1,0 +1,16 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Run maxmin.c",
+            "type": "cppdbg",
+            "request": "launch",
+            "program": "${workspaceFolder}\\maxmin.exe",
+            "args": [],
+            "stopAtEntry": false,
+            "cwd": "${workspaceFolder}",
+            "externalConsole": true,  // Ensures you see output
+            "MIMode": "gdb"
+        }
+    ]
+}
